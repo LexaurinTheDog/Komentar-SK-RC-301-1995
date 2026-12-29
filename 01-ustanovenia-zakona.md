@@ -50,6 +50,11 @@ Výkladovú otázku vyvoláva dikcia odseku 5, podľa ktorej sa desaťmiestne č
 
 Praktický význam § 2 je značný: prevádzkovateľ, ktorý pri zaraďovaní údajov zistí, že rodné číslo nezodpovedá týmto pravidlám (napr. desaťmiestne číslo nie je deliteľné jedenástimi alebo mesiac je vyjadrený nemožným dvojčíslím), je povinný požiadať o overenie (§ 7 ods. 5) a ministerstvo takéto číslo zmení (§ 8 ods. 1 písm. a)). Rodné čísla pridelené pred účinnosťou zákona zostávajú v platnosti len vtedy, ak spĺňajú podmienky § 2 (§ 10 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/15/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-15-2023.md)
+  > „Okrem toho je žalobca v rozhodnutí pobočky, aj rozhodnutí ústredia označený rodným číslom, ktoré je podľa § 2 ods. 1 zákona NR SR č. 301/1995 Z. z. o rodnom čísle v znení neskorších predpisov trvalým identifikačným osobným údajom fyzickej osoby, ktorý zabezpečuje jej jednoznačnosť v informačných systémoch. Označenie rodným číslom tak dostatočne identifikuje fyzickú osobu a jej eventuálne označenie aj inými (ďalšími) údajmi nemôže na jej jednoznačnej identifikácii nič meniť.“
+
 ### § 3 — Register
 
 **Znenie predpisu:**

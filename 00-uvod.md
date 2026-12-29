@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vychádza z konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) účinného od **15. 7. 2024**, ktoré bolo strojovo prevzaté a overené kontrolným súčtom SHA-256. V histórii predpisu Slov-Lex uvádza ako novely zákony č. 515/2003 Z. z., 310/2021 Z. z. a 160/2024 Z. z.; ku dňu spracovania (20. 12. 2026) neeviduje žiadne budúce znenie ani zrušenie predpisu. Výklad vychádza zo samotného textu zákona a z jeho poznámok pod čiarou, bez komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie.** Príklady sú fiktívne.
+Komentár vychádza z konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) účinného od **15. 7. 2024**, ktoré bolo strojovo prevzaté a overené kontrolným súčtom SHA-256. V histórii predpisu Slov-Lex uvádza ako novely zákony č. 515/2003 Z. z., 310/2021 Z. z. a 160/2024 Z. z.; ku dňu spracovania (20. 12. 2026) neeviduje žiadne budúce znenie ani zrušenie predpisu. Výklad vychádza zo samotného textu zákona a z jeho poznámok pod čiarou, bez komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Príklady sú fiktívne.
 
 ## Základné údaje
 
