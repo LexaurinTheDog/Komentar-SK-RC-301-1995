@@ -55,6 +55,14 @@ Praktický význam § 2 je značný: prevádzkovateľ, ktorý pri zaraďovaní �
 - *NSS SR* [7Ssk/15/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 20. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-15-2023.md)
   > „Okrem toho je žalobca v rozhodnutí pobočky, aj rozhodnutí ústredia označený rodným číslom, ktoré je podľa § 2 ods. 1 zákona NR SR č. 301/1995 Z. z. o rodnom čísle v znení neskorších predpisov trvalým identifikačným osobným údajom fyzickej osoby, ktorý zabezpečuje jej jednoznačnosť v informačných systémoch. Označenie rodným číslom tak dostatočne identifikuje fyzickú osobu a jej eventuálne označenie aj inými (ďalšími) údajmi nemôže na jej jednoznačnej identifikácii nič meniť.“
 
+<a name="jud-sk-36168a9aff4c358fb935"></a>
+
+**Neaktívne IČO a identifikácia adresáta.** Najvyšší správny súd v bodoch 27 a 28 vysvetlil, že rodné číslo uvedené v oboch správnych rozhodnutiach odstránilo pochybnosť o osobe adresáta aj pri neaktívnom IČO. Ostatné vytýkané pochybenia však obstáli a súd kasačnú sťažnosť žalovanej zamietol.
+
+[NSS SR · 7Ssk/16/2023 · 28. 2. 2024 · ECLI:SK:NSSSR:2024:9623200357.1](judikatura/NSS-SR-7Ssk-16-2023.md)
+
+> „V danom prípade však v rozhodnutí pobočky aj ústredia žalovanej bolo navyše uvedené aj rodné číslo žalobcu, ktoré jednoznačne identifikuje fyzickú osobu (porov. § 2 ods. 1 zákona č. 301/1995 Z. z. o rodnom čísle v znení neskorších predpisov). Napriek tomu, že prvostupňové rozhodnutie popri tom uvádza aj neaktívne IČO žalobcu, nemožno tvrdiť, že by došlo k nemožnosti či nezrozumiteľnosti pri identifikácii žalobcu, čo v konečnom dôsledku dokazuje aj to, že počas celého správneho (súdneho) konania nevystali pochybnosti, že by rozhodnutia nemali byť adresované práve žalobcovi.“
+
 ### § 3 — Register
 
 **Znenie predpisu:**
